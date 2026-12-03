@@ -93,6 +93,8 @@ See my metaRAW page below, including the metadata of my score above the score, a
 
 ## Week 8: Music As Sound
 
+### 3-Track Table 
+
 |                    | Track 1                                                                                                          | Track 2                                                                                    | Track 3                                                     |
 |--------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------------|
 | Title              | Niel Gow's Lament for the Death of his 2nd Wife                                                                  | 71st Highlander's Farewell to Edinburgh / Pipe-Major Gray's Farewell to the Glasgow Police | Stirling Castle / Harvest Home                              |
@@ -106,3 +108,9 @@ See my metaRAW page below, including the metadata of my score above the score, a
 | Bits per second    | 64kbps                                                                                                           | 468kbps                                                                                    | 64kbps                                                      |
 | Duration           | 2:09                                                                                                             | 3:27                                                                                       | 2:00                                                        |
 
+### Task 2 Images
+
+Niel Gow's Lament For The Death Of His 2nd Wife 2nd Version 
+
+![Niel Gow's Lament Waveform](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion_Waveform.png)
+![Niel Gow's Lament Spectrogram](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion_Spectrogram.png)
