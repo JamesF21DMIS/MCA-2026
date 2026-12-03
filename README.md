@@ -90,3 +90,19 @@ When adding the genre, i put it under "Scottish fiddle tune" using '<notesStmt>'
 See my metaRAW page below, including the metadata of my score above the score, and additional comments on how the formatting could be improved, located below the score
 
 [Farewell to Whisky, Metadata and Score](https://jamesf21dmis.github.io/MCA-2026/metaRAW.html)
+
+## Week 8: Music As Sound
+
+|                    | Track 1                                                                                                          | Track 2                                                                                    | Track 3                                                     |
+|--------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------------|
+| Title              | Niel Gow's Lament for the Death of his 2nd Wife                                                                  | 71st Highlander's Farewell to Edinburgh / Pipe-Major Gray's Farewell to the Glasgow Police | Stirling Castle / Harvest Home                              |
+| Artist             | Jerald Franklin Archer                                                                                           | John MacFadyen                                                                             | William Craig                                               |
+| Copyright          | Attribution 3.0 United States                                                                                    | Attribution-NonCommercial-NoDerivs 4.0 International                                       | Attribution-Noncommercial-Share Alike 2.5 UK: Scotland      |
+| Genre              | Scottlish Fiddle Music                                                                                           | Scottish Traditional Music, Highland bagpipes                                              | Scottish Fiddle Music                                       |
+| Source             | Internet Archive: https://archive.org/details/NielGowsLamentForTheDeathOfHis2ndWifePerformedByJeraldFranklin_463 | Internet Archive: https://archive.org/details/raretunes-mac-fadyen-71st-highlanders        | Internet Archive: https://archive.org/details/craighornpipe |
+| File/Audio Format  | MP3                                                                                                              | Format: FLAC                                                                               | MP3                                                         |
+| Number of Channels | 1                                                                                                                | 2                                                                                          | 2                                                           |
+| Sample Rate        | 22,050Hz                                                                                                         | 44,100Hz                                                                                   | 22,050Hz                                                    |
+| Bits per second    | 64kbps                                                                                                           | 468kbps                                                                                    | 64kbps                                                      |
+| Duration           | 2:09                                                                                                             | 3:27                                                                                       | 2:00                                                        |
+
