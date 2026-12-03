@@ -108,9 +108,18 @@ See my metaRAW page below, including the metadata of my score above the score, a
 | Bits per second    | 64kbps                                                                                                           | 468kbps                                                                                    | 64kbps                                                      |
 | Duration           | 2:09                                                                                                             | 3:27                                                                                       | 2:00                                                        |
 
+
 ### Task 2 Images
 
-Niel Gow's Lament For The Death Of His 2nd Wife 2nd Version 
+Niel Gow's Lament For The Death Of His 2nd Wife 2nd Version
 
+![Niel Gow's Lament Waveform](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion%20Waveform.png)
+![Niel Gow's Lament Spectrogram](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion%20Spectrogram.png)
+
+![71st Highlander's Farewell to Edinburgh Waveform](data/RaretunesMacFadyen71stHighlanders%20Waveform.png)
+![71st Highlander's Farewell to Edinburgh Spectrogram](data/RaretunesMacFadyen71stHighlanders%20Spectrogram.png)
+
+![Stirling Castle / Harvest Home Waveform](data/Stirling%20Castle,%20Harvest%20Home%20Waveform.png)
+![Stirling Castle / Harvest Home Spectrogram](data/Stirling%20Castle,%20Harvest%20Home%20Spectrogram.png)
 ![Niel Gow's Lament Waveform](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion_Waveform.png)
 ![Niel Gow's Lament Spectrogram](data/NielGowsLamentForTheDeathOfHis2ndWife2ndVersion_Spectrogram.png)
