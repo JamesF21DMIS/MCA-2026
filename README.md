@@ -125,3 +125,12 @@ Stirling Castle / Harvest Home
 
 ![Stirling Castle / Harvest Home Waveform](data/Stirling%20Castle,%20Harvest%20Home%20Waveform.png)
 ![Stirling Castle / Harvest Home Spectrogram](data/Stirling%20Castle,%20Harvest%20Home%20Spectrogram.png)
+
+
+## Week 9: Analysing and extracting data from audio
+
+### MFCC Histogram discussion:
+
+Looking at the histograms, its clear there are significant differences between my 3 selected tracks. In the first of the 20 histograms produced, Gow's Lament sits around -14,  Stirling Castle (craighornpipe) around -10 and MacFadyen at around -8.5. The second of the 20 histograms is then able to separate them more clearly, MacFadyen being around 0, Gow around 1.6 and Stirling Castle around 5. 
+
+Because MFCC's describe timbre, I had then expected the bagpipes to stand out most, which they did. The constant tone shows as a very narrow spike in feature 0, whereas the two other fiddle tracks are much more spread. However I didn't expect the fiddle recordings to differ so much in feature 1, but I think this could be explained by the fact that Stirling Castle is an older recording of lower quality. One limitation is that MacFadyen had much more frames, 8,936 vs 2781 for Gow and 2596 for Stirling Castle / Harvest Home. This means that MacFadyen's bars look bigger purely ebcause there's more frames.
