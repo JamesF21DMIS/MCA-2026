@@ -17,5 +17,5 @@ Genre was the hardest metadata field to justify. In Week 5, I discussed VIAF and
 
 ### Sources:
 
-Creative Commons: https://creativecommons.org/build/
-MEI Guidelines: https://music-encoding.org/guidelines/v5/content/index.html
+- Creative Commons: https://creativecommons.org/build/
+- MEI Guidelines: https://music-encoding.org/guidelines/v5/content/index.html
