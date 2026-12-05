@@ -1,5 +1,7 @@
 ## Week 10: Audio similarity & transcription
 
+[Week 1](Home.md) · [Week 2](Week2.md) · [Week 3](Week3.md) · [Week 4](Week4.md) · [Week 5](Week5.md) · [Week 7](Week7.md) · [Week 8](Week8.md) · [Week 9](Week9.md) · [Week 10](Week10.md)
+
 ### Task 1: Similarity
 
 I used the Week 10 similarity notebook and replaced the three country tracks with my three week 9 chromagraph CSVs. My tracks were renamed to fit the notebook's file naming and thus ensure the code ran as usual.
