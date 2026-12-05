@@ -1,4 +1,4 @@
-## Week 9: Analysing and extracting data from audio
+# Week 9: Analysing and extracting data from audio
 
 [Week 1](README.md) · [Week 2](Week2.md) · [Week 3](Week3.md) · [Week 4](Week4.md) · [Week 5](Week5.md) · [Week 7](Week7.md) · [Week 8](Week8.md) · [Week 9](Week9.md) · [Week 10](Week10.md)
 
@@ -20,7 +20,7 @@ Stirling Castle / Harvest Home (William Craig)
 
 Raw data (CSV): [Gow MFCC](data/Niel%20Gow%20MFCC%20Data.csv) · [Gow Chroma](data/Niel%20Gow%20Chromagram%20Data.csv) · [MacFadyen MFCC](data/MacFadyen%20MFCC%20Data.csv) · [MacFadyen Chroma](data/MacFadyen%20Chromagram%20Data.csv) · [Stirling Castle MFCC](data/Craighornpipe%20MFCC%20Data.csv) · [Stirling Castle Chroma](data/Craighornpipe%20Chromagram%20Data.csv)
 
-### Task 2: Compute and visualize features with histograms
+## Task 2: Compute and visualize features with histograms
 
 **Niel Gow's Lament**
 
