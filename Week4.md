@@ -7,6 +7,12 @@ Firstly, I exported my transcription of Farewell to Whisky from MuseScore as a M
 
 [jSymbolic feature values (CSV)](data/jsymbolic-features.csv.csv)
 
+Range: 24
+Mean Pitch: 73
+Most Common Pitch Class: 10
+Last Pitch: 77
+Most Common Rhythmic Value: 0.25
+
 Secondly I followed the music21 instructions and managed to extract a piano roll, pitch histogram, and a scatter plot of pitches:
 
 ![Piano roll of Farewell to Whisky](data/piano-roll.png)
@@ -15,4 +21,4 @@ Secondly I followed the music21 instructions and managed to extract a piano roll
 
 ### Reflection:
 
-Using jSymbolic and music21, I analysed my transcription and the results showed B♭ as the most common pitch class, however the histogram showed D5 as the most frequent single note which suggests that the two tools measure slightly different things. Values were also misleading in certain aspects, for example the mean pitch of C# doesn't appear in the excerpt. 
+Using both jSymbolic and music21, I analysed my transcription and the results varied. jSymbolic showed a numerical value of 10 for the most common pitch class (key), which I was then able to work out into a B♭ using the jSymbolic manual, however the music21 histogram showed D5 as the most frequent single note which suggests that the two tools measure slightly different things.
