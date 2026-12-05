@@ -1,7 +1,7 @@
 
 # \[Lab Tasks\]
 <!-- Version 1.0 -->
-[WEEK 1](./) · [WEEK 2](Week 2.md) 
+[WEEK 1](./) · [WEEK 2](Week2.md) 
 
 ## Week 1
 
