@@ -1,4 +1,4 @@
-## Week 10: Audio similarity & transcription
+# Week 10: Audio similarity & transcription
 
 [Week 1](README.md) · [Week 2](Week2.md) · [Week 3](Week3.md) · [Week 4](Week4.md) · [Week 5](Week5.md) · [Week 7](Week7.md) · [Week 8](Week8.md) · [Week 9](Week9.md) · [Week 10](Week10.md)
 
@@ -21,4 +21,4 @@ Automatic Transcription from Sonic Visualiser:
 
 ![Automatic transcription of Farewell to Whisky](data/FarewellToWhiskyTranscribed.png)
 
-Comparing my original transcription of Farewell to Whisky with that of the automatic transcription from Sonic Visualiser was quite a shock and the result was vastly inaccurate. One of the most obvious changes that had occurred was the key. My original is in B-flat major, but the transcription had then been changed, being given three sharps instead. Additionally lots of chords had been input where instead there should only be one note at a time. Furthermore, its clear that Sonic Visualiser had gotten very confused due to detecting notes stacked on top of eachother. Another thing i noticed was that the title, composer, and instrument have all disappeared. 
+Comparing my original transcription of Farewell to Whisky with that of the automatic transcription from Sonic Visualiser was quite a shock because the result was so vastly inaccurate. One of those most obvious changes that had occurred was the key. My original is in B-flat major, but the transcription had then been changed, being given three sharps instead. Additionally lots of chords had been input where instead there should only be one note at a time. Furthermore, its clear that Sonic Visualiser had gotten very confused due to detecting notes stacked on top of eachother. Another thing i noticed was that the title, composer, and instrument have all disappeared. 
