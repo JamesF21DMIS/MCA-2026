@@ -43,7 +43,7 @@ Setting up the metadata table showed me that the metadata only describes the fil
 
 ### Sources: 
 
-Github table Generator: https://www.tablesgenerator.com/markdown_tables
-Internet Archive: https://archive.org/details/NielGowsLamentForTheDeathOfHis2ndWifePerformedByJeraldFranklin_463
-Internet Archive: https://archive.org/details/raretunes-mac-fadyen-71st-highlanders 
-Internet Archive: https://archive.org/details/craighornpipe 
+- Github table Generator: https://www.tablesgenerator.com/markdown_tables
+- Internet Archive: https://archive.org/details/NielGowsLamentForTheDeathOfHis2ndWifePerformedByJeraldFranklin_463
+- Internet Archive: https://archive.org/details/raretunes-mac-fadyen-71st-highlanders 
+- Internet Archive: https://archive.org/details/craighornpipe 
