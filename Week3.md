@@ -8,4 +8,4 @@ Firstly I exported my Week 2 transcription of Farewell to Whisky from MuseScore 
 
 [Farewell to Whisky Mei](data/FarewelltoWhiskyMuseScore.mei)
 
-- **Please see the following link:**(https://jamesf21dmis.github.io/MCA-2026/verovio.html)
+<iframe src="verovio.html" width="100%" height="900" style="border:1px solid #ccc;"></iframe>
