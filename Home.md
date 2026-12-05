@@ -1,7 +1,7 @@
 
-# \[Lab Tasks\]
-<!-- Version 1.0 -->
-[WEEK 1](./) · [WEEK 2](Week2.md) 
+# Home Page
+
+[Week 1](Home.md) · [Week 2](Week2.md) · [Week 3](Week3.md) · [Week 4](Week4.md) · [Week 5](Week5.md) · [Week 7](Week7.md) · [Week 8](Week8.md) · [Week 9](Week9.md) · [Week 10](Week10.md)
 
 ## Week 1
 
