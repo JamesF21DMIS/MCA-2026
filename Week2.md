@@ -4,7 +4,7 @@
 
 I transcribed the first 10 bars of Farewell to Whisky into MuseScore, starting with the Audiveris tool, and then I started correcting the result against the original scan. 
 
-MuseScore File:  
+MuseScore File: [Farewell to Whisky MuseScore File](data/Farewell to Whisky MuseScore.mscz)
 
 ### What the OMR engine got wrong
 - **Mishandled the file:** Audiveris refused the PDF of the page I downloaded from HMS.Scot outright. The PDF was too big for Audiveris to handle it seemed so I had to crop the page to a just "Farewell to Whisky" as opposed to the full page which included another tune above it.
