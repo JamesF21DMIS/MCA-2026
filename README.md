@@ -1,5 +1,4 @@
 
-# Home Page
 
 [Week 1](README.md) · [Week 2](Week2.md) · [Week 3](Week3.md) · [Week 4](Week4.md) · [Week 5](Week5.md) · [Week 7](Week7.md) · [Week 8](Week8.md) · [Week 9](Week9.md) · [Week 10](Week10.md)
 
@@ -10,7 +9,7 @@
 
 ### My own reflection regarding challenges to working with music and music-related data:
 
-  ### Challenges of working with music data
+### Challenges of working with music data
 Most of my own engagement with music comes through DJing and producing house music, which makes the problem of "music data" very visible. A modern dance track can't truly be accurately represented by a score. The raw data exists as an audio file exported from popular music production software like FL Studio or Ableton. Key information like credits, tempo and key is spread across streaming platforms or DJ software. Additionally details across these platforms are often incomplete or inconsistent. Yet, the Main challenges I have observed with working with music data are the following; 
 - The first is access in the sense that a lot of music is restricted by copyright, paywalls or rare physical formats
 - The second is curation and the way that decisions are made around what gets collected and how it is described.
