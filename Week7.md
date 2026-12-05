@@ -9,4 +9,4 @@ When adding the genre, i put it under "Scottish fiddle tune" using '<notesStmt>'
 ### Formatting the metadata
 See my metaRAW page below, including the metadata of my score above the score, and additional comments on how the formatting could be improved, located below the score
 
-[Farewell to Whisky, Metadata and Score](https://jamesf21dmis.github.io/MCA-2026/metaRAW.html)
+<iframe src="metaRAW.html" width="100%" height="1000" style="border:1px solid #ccc;"></iframe>
