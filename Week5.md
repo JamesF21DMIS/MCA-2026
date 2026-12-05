@@ -15,7 +15,7 @@
 
 ### Reflection: 
 
-I chose my five elements by considering who would use a catalogue for Gow's music. Title and artist are basics anyone would search by, publisher and date matter more to historians  interested in how fiddle music was printed around 1800, and key helps musicians replicate the piece. I then linked Niel Gow as an artist to his VIAF record using '@auth' and '@auth.uri'. Additionally when looking at the lecture example i noticed the composer was placed inside '<respStmt>', so i decided to just replicate this approach despite the MEI sample file I looked at using a '<composer>' element instead as I wanted to just align myself with the course's approach.
+I chose my five elements by considering who would use a catalogue for Gow's music. Title and artist are basics anyone would search by, publisher and date matter more to historians  interested in how fiddle music was printed around 1800, and key helps musicians replicate the piece. I then linked Niel Gow as an artist to his VIAF record using '@auth' and '@auth.uri'. Additionally when looking at the lecture example i noticed the composer was placed inside `<respStmt>`, so i decided to just replicate this approach despite the MEI sample file I looked at using a `<composer>` element instead as I wanted to just align myself with the course's approach.
 
 ### Sources 
 
