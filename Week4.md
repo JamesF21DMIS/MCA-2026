@@ -22,3 +22,8 @@ Secondly I followed the music21 instructions and managed to extract a piano roll
 ### Reflection:
 
 Using both jSymbolic and music21, I analysed my transcription and the results varied. jSymbolic showed a numerical value of 10 for the most common pitch class (key), which I was then able to work out into a B♭ using the jSymbolic manual, however the music21 histogram showed D5 as the most frequent single note which suggests that the two tools measure slightly different things.
+
+### Sources:
+
+jSymbolic Manual: https://jmir.sourceforge.net/manuals/jSymbolic_manual/home.html
+
