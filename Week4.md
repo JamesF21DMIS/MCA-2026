@@ -12,3 +12,7 @@ Secondly I followed the music21 instructions and managed to extract a piano roll
 ![Piano roll of Farewell to Whisky](data/piano-roll.png)
 ![Pitch histogram of Farewell to Whisky](data/pitch-histogram.png)
 ![Scatter plot (pitches) of Farewell to Whisky](data/Scatterplot.png)
+
+### Reflection:
+
+Using jSymbolic and music21, I analysed my transcription and the results showed B♭ as the most common pitch class, however the histogram showed D5 as the most frequent single note which suggests that the two tools measure slightly different things. Values were also misleading in certain aspects, for example the mean pitch of C# doesn't appear in the excerpt. 
