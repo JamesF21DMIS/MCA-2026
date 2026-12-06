@@ -9,13 +9,14 @@
 
 ### XML Differences:
  
-Size: The MusicXML file uses a lot more of lines of code than that of the MEI file (1,371 vs 310) this is mainly down to the way that the MEI file stores most details as attributes as one element whereas the Music XML nests them as child elements
+Size: The MusicXML file uses a lot more lines of code than that of the MEI file (1,371 vs 310) this is mainly down to the way that the MEI file stores most details as attributes as one element whereas the Music XML nests them as child elements
  
 Layout: One thing that MEI sacrifices compared to the MusicXML file is all of the code relating to MuseScore's own page setup as seen in the 'defaults' section, containing various dimensions and font information
 
 The location of key, time signature and clef: MusicXML puts this information inside the attributes tag, whereas MEI puts them inside scoreDef and staffDef
 
 <iframe src="verovio.html" width="100%" height="900" style="border:1px solid #ccc;"></iframe>
+
 
 ### Reflection:
 
