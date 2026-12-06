@@ -4,7 +4,7 @@
 
 # Week 1
 
-### Theme: Niel Gow and the Gow family’s printed fiddle music
+### Theme: Niel Gow and the Traditional Scottish Music 
   https://www.hms.scot/prints/copy/8/
 
 ### My own reflection regarding challenges to working with music and music-related data:
