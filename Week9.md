@@ -26,29 +26,29 @@ Raw data (CSV): [Gow MFCC](data/Niel%20Gow%20MFCC%20Data.csv) · [Gow Chroma](da
 
 **Niel Gow's Lament**
 
-![Niel Gow spectrogram histograms](data/Niel_Gow_Spectrogram_Histogram.png)
+![Niel Gow spectrogram histograms](data/Niel%20Gow%20Spectrogram%20Histogram.png)
 
 **71st Highlander's Farewell to Edinburgh**
 
-![MacFadyen spectrogram histograms](data/MacFadyen_Spectrogram_Histograms.png)
+![MacFadyen spectrogram histograms](data/MacFadyen%20Spectrogram%20Histograms.png)
 
 **Stirling Castle / Harvest Home**
 
-![Stirling Castle spectrogram histograms](data/Craighornpipe_Spectrogram_Histograms.png)
+![Stirling Castle spectrogram histograms](data/Craighornpipe%20Spectrogram%20Histograms.png)
 
 ### Chromagram Histograms:
 
 **Niel Gow's Lament**
 
-![Niel Gow chroma histograms](data/Niel_Gow_Chroma_Histograms.png)
+![Niel Gow chroma histograms](data/Niel%20Gow%20Chroma%20Histograms.png)
 
 **71st Highlander's Farewell to Edinburgh**
 
-![MacFadyen chroma histograms](data/MacFadyen_Chroma_Histograms.png)
+![MacFadyen chroma histograms](data/MacFadyen%20Chroma%20Histograms.png)
 
 **Stirling Castle / Harvest Home**
 
-![Stirling Castle chroma histograms](data/Craighornpipe_Chroma_Histograms.png)
+![Stirling Castle chroma histograms](data/Craighornpipe%20Chroma%20Histograms.png)
 
 ### MFCC Histograms:
 
