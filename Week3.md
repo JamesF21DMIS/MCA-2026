@@ -20,4 +20,4 @@ The location of key, time signature and clef: MusicXML puts this information ins
 
 ### Reflection:
 
-Firstly I exported my Week 2 transcription of Farewell to Whisky from MuseScore as a MusicXML, then converted it to MEI using Verovio. Then I followed the instructions by uploading my MEI file to the data section of my repository, before appropriately adjusting the Verovio html page and analysing the differences between the two formats. 
+Firstly I exported my Week 2 transcription of Farewell to Whisky from MuseScore as a MusicXML, then converted it to MEI using Verovio. Then I followed the instructions by uploading my MEI file to the data section of my repository, before appropriately adjusting the Verovio html page and analysing the differences between the two formats. A standout moment was the drastic way in which the conversion cut down on the lines of code used, with MEI being far shorter due to getting rid of MuseScore's own layout code, which made it more code efficient, but meant that the files aren't truly equivalent
