@@ -6,7 +6,7 @@ I transcribed the first 10 bars of Farewell to Whisky into MuseScore, starting w
 
 MuseScore File: [Farewell to Whisky MuseScore File](Farewell%20to%20Whisky%20MuseScore.mscz)
 
-### What the OMR engine got wrong
+### OMR engine inaccuracies
 - File error: Audiveris refused the PDF of the page I downloaded from HMS.Scot outright. The PDF was too big for Audiveris to handle it seemed so I had to crop the page to a just "Farewell to Whisky" as opposed to the full page which included another tune above it.
 - Structure: it split one piece into two separate files when i went to export.
 - Text: the title and caption were mangled. "Compofed for this 2d Edition" became "Ccmpoffd for thiS' Edition" and "Whisky" disappeared completely.
